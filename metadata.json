@@ -1,0 +1,5 @@
+{
+  "name": "KitchenWhales",
+  "description": "An online store for KitchenWhales featuring a customer shop and an admin panel for inventory and order management.",
+  "requestFramePermissions": []
+}
